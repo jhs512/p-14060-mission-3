@@ -13,7 +13,7 @@ public class AppTestRunner {
         ByteArrayOutputStream output = TestUtil.setOutToByteArray();
         AppContext.renew(scanner);
         new App().run();
-
+        TestUtil.clearSetOutToByteArray();
         return output.toString();
     }
 }
